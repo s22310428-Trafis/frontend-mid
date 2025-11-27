@@ -1,0 +1,99 @@
+{
+    "Profile": {
+        "name": "Trafis Lompoliuw",
+        "title": "Front-end Developer",
+        "bio": "Passionate Front-end Developer focused on building responsive, accessible, and performant web applications. I love turning complex problems into simple, beautiful, and intuitive designs.",
+        "age": 20,
+        "asal": "Minahasa, Indonesia",
+        "Phone": "+62 8152-2420-7634",
+        "Email": "trafis@example.com",
+        "Picture": "Image.png",
+        "Socials": {
+            "LinkedIn": "https://linkedin.com/in/trafis",
+            "GitHub": "https://github.com/trafis",
+            "Instagram": "https://instagram.com/trafis"
+        },
+        "Skills": [
+            "HTML",
+            "CSS",
+            "JavaScript",
+            "React",
+            "Tailwind CSS",
+            "Git",
+            "Vite",
+            "Node.js"
+        ],
+        "Hobby": [
+            "Badminton",
+            "Basketball",
+            "Volleyball",
+            "Coding",
+            "Traveling"
+        ],
+        "Experience": [
+            {
+                "id": 1,
+                "role": "Junior Front-end Developer",
+                "company": "Tech Solutions Inc.",
+                "date": "2024 - Present",
+                "description": "Developing and maintaining user-facing features using React.js. Collaborating with back-end developers and designers."
+            },
+            {
+                "id": 2,
+                "role": "Web Development Intern",
+                "company": "Creative Studio",
+                "date": "2023 - 2024",
+                "description": "Assisted in building responsive websites. Learned best practices in HTML, CSS, and JavaScript."
+            }
+        ],
+        "Education": [
+            {
+                "id": 1,
+                "degree": "Bachelor of Computer Science",
+                "school": "University of Klabat",
+                "date": "2027 - Present"
+            },
+            {
+                "id": 2,
+                "degree": "High School",
+                "school": "SMA UNKLAB",
+                "date": "2020 - 2023"
+            }
+        ],
+        "Projects": [
+            {
+                "id": 1,
+                "title": "E-Commerce Dashboard",
+                "description": "A comprehensive dashboard for managing products, orders, and users. Built with React and Tailwind CSS.",
+                "tech": [
+                    "React",
+                    "Tailwind",
+                    "Chart.js"
+                ],
+                "link": "#"
+            },
+            {
+                "id": 2,
+                "title": "Weather App",
+                "description": "Real-time weather application using OpenWeatherMap API.",
+                "tech": [
+                    "JavaScript",
+                    "API",
+                    "CSS"
+                ],
+                "link": "#"
+            },
+            {
+                "id": 3,
+                "title": "Portfolio Website",
+                "description": "Personal portfolio website to showcase skills and projects.",
+                "tech": [
+                    "React",
+                    "Vite",
+                    "Tailwind"
+                ],
+                "link": "#"
+            }
+        ]
+    }
+}
